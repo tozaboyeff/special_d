@@ -1,0 +1,592 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dilnoza ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #09000d;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+/* HEADER */
+
+header {
+    padding: 20px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(10,0,15,.95);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #48134e;
+    backdrop-filter: blur(15px);
+}
+
+.logo {
+    font-family: 'Great Vibes', cursive;
+    font-size: 38px;
+    color: #ff55d9;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #ff55d9;
+}
+
+.nav-btn {
+    padding: 11px 20px;
+    border: 1px solid #ff55d9;
+    border-radius: 30px;
+    color: white;
+    text-decoration: none;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 650px;
+    padding: 80px 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    position: relative;
+    background: radial-gradient(circle at 75% 50%, #471052, transparent 45%);
+}
+
+.hero-content {
+    max-width: 550px;
+    z-index: 2;
+}
+
+.subtitle {
+    color: #ff6bdd;
+    font-size: 20px;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 110px;
+    margin: 10px 0;
+    text-shadow: 0 0 25px #ff40d0;
+}
+
+.hero h1 span {
+    color: #ff55d9;
+}
+
+.hero h2 {
+    font-size: 25px;
+    color: #ff75df;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #d6c5db;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+    padding: 14px 25px;
+    border-radius: 35px;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.primary-btn {
+    background: linear-gradient(90deg,#ff35c9,#d90091);
+    color: white;
+    box-shadow: 0 0 25px #e82bbb;
+}
+
+.secondary-btn {
+    border: 1px solid #ff55d9;
+    color: white;
+}
+
+.primary-btn:hover,
+.secondary-btn:hover {
+    transform: translateY(-5px);
+}
+
+/* DILNOZA RASMI */
+
+.hero-image {
+    width: 370px;
+    height: 450px;
+    position: relative;
+    flex-shrink: 0;
+    border: 3px solid #ff55d9;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 0 25px #ff39d0,
+                0 0 60px #9c16a5;
+    animation: glow 3s infinite alternate;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.image-heart {
+    position: absolute;
+    bottom: 10px;
+    right: 20px;
+    color: #ff55d9;
+    font-size: 55px;
+    text-shadow: 0 0 20px #ff39d0;
+}
+
+@keyframes glow {
+    from {
+        box-shadow: 0 0 20px #ff39d0;
+    }
+    to {
+        box-shadow: 0 0 60px #ff39d0;
+    }
+}
+
+/* HEARTS */
+
+.floating-heart {
+    position: absolute;
+    top: 20%;
+    left: 48%;
+    color: #ff55d9;
+    font-size: 35px;
+    animation: float 4s infinite ease-in-out;
+}
+
+.heart2 {
+    top: 70%;
+    left: 5%;
+    animation-delay: 1s;
+}
+
+.heart3 {
+    top: 15%;
+    left: 85%;
+    animation-delay: 2s;
+}
+
+@keyframes float {
+    0%,100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-25px);
+    }
+}
+
+/* ABOUT */
+
+.about {
+    margin: 30px 7%;
+    padding: 60px;
+    border: 1px solid #52165d;
+    border-radius: 30px;
+    background: linear-gradient(135deg,#16091d,#09000d);
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    box-shadow: 0 0 30px #380b42;
+}
+
+.rose {
+    font-size: 110px;
+}
+
+.about-content h2 {
+    font-size: 32px;
+    color: #ff70dc;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    color: #d7c9dc;
+    line-height: 2;
+}
+
+.about-content h3 {
+    font-family: 'Great Vibes', cursive;
+    color: #ff55d9;
+    font-size: 38px;
+    margin-top: 20px;
+}
+
+/* REASONS */
+
+.reasons {
+    padding: 80px 7%;
+    text-align: center;
+}
+
+.reasons h2 {
+    font-size: 30px;
+    color: #ff70dc;
+    margin-bottom: 35px;
+}
+
+.reason-container {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+
+.reason-card {
+    padding: 35px 20px;
+    background: #15091d;
+    border: 1px solid #52165d;
+    border-radius: 20px;
+    transition: .3s;
+}
+
+.reason-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #c72cbb;
+    border-color: #ff55d9;
+}
+
+.reason-card span {
+    font-size: 40px;
+}
+
+.reason-card h3 {
+    color: #ff70dc;
+    margin: 15px 0;
+}
+
+.reason-card p {
+    color: #c9b9d0;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* LETTER */
+
+.letter {
+    padding: 80px 20px;
+    text-align: center;
+    background: radial-gradient(circle,#36103f,#09000d 70%);
+}
+
+.letter-box {
+    max-width: 650px;
+    margin: auto;
+    padding: 50px;
+    border: 1px solid #ff55d9;
+    border-radius: 25px;
+    background: rgba(20,5,27,.85);
+    box-shadow: 0 0 40px #8c168c;
+}
+
+.big-heart {
+    font-size: 60px;
+}
+
+.letter-box h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 55px;
+    color: #ff70dc;
+    margin: 20px 0;
+}
+
+.letter-box p {
+    color: #e4d5e9;
+    line-height: 2.1;
+    font-size: 14px;
+}
+
+.letter-box strong {
+    color: #ff55d9;
+}
+
+.letter-box h3 {
+    color: #ff70dc;
+    font-family: 'Great Vibes', cursive;
+    font-size: 35px;
+    margin-top: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 30px;
+    text-align: center;
+    background: #060009;
+    border-top: 1px solid #431048;
+    color: #c5a6ce;
+    font-size: 13px;
+    line-height: 2;
+}
+
+/* MOBILE */
+
+@media(max-width:900px) {
+    header {
+        padding: 18px 5%;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 65px 6%;
+    }
+
+    .hero h1 {
+        font-size: 85px;
+    }
+
+    .hero-image {
+        width: 280px;
+        height: 340px;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+
+    .about {
+        flex-direction: column;
+        text-align: center;
+        padding: 35px 20px;
+    }
+
+    .reason-container {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:500px) {
+    .logo {
+        font-size: 30px;
+    }
+
+    .nav-btn {
+        font-size: 11px;
+        padding: 10px 13px;
+    }
+
+    .hero h1 {
+        font-size: 70px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .hero-image {
+        width: 230px;
+        height: 290px;
+    }
+
+    .description {
+        font-size: 13px;
+    }
+
+    .reason-container {
+        grid-template-columns: 1fr;
+    }
+
+    .reasons h2 {
+        font-size: 24px;
+    }
+
+    .letter-box {
+        padding: 30px 20px;
+    }
+
+    .letter-box h2 {
+        font-size: 43px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="#" class="logo">♡ Dilnoza</a>
+
+    <nav>
+        <a href="#home">Bosh sahifa</a>
+        <a href="#about">Biz haqimizda</a>
+        <a href="#reasons">Sevgim sabablari</a>
+        <a href="#letter">Maktub</a>
+    </nav>
+
+    <a href="#letter" class="nav-btn">❤️ Seni sevaman</a>
+</header>
+
+<section class="hero" id="home">
+
+    <div class="floating-heart">♥</div>
+    <div class="floating-heart heart2">♥</div>
+    <div class="floating-heart heart3">♥</div>
+
+    <div class="hero-content">
+        <p class="subtitle">Senga atab yozildi...</p>
+
+        <h1>Dilnoza <span>♡</span></h1>
+
+        <h2>Sen mening baxtimsan...</h2>
+
+        <p class="description">
+            Hayotimda borliging uchun rahmat.
+            Sen men uchun juda qadrlisan.
+            Ushbu kichik sayt faqat sen uchun! ❤️
+        </p>
+
+        <div class="buttons">
+            <a href="#letter" class="primary-btn">
+                ❤️ Seni sevaman
+            </a>
+
+            <a href="#about" class="secondary-btn">
+                Ko'proq bilish
+            </a>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <img src="dilnoza.jpg" alt="Dilnoza ❤️">
+        <div class="image-heart">♡</div>
+    </div>
+
+</section>
+
+<section class="about" id="about">
+
+    <div class="rose">🌹</div>
+
+    <div class="about-content">
+        <h2>Biz haqimizda ♡</h2>
+
+        <p>
+            Ba'zi insonlar hayotimizga kirib keladi
+            va dunyomizni yanada go'zal qiladi.
+
+            Dilnoza, sen ham men uchun shunday
+            insonlardan birisan.
+        </p>
+
+        <h3>Rahmat sen uchun! ❤️</h3>
+    </div>
+
+</section>
+
+<section class="reasons" id="reasons">
+
+    <h2>Nima uchun seni qadrlayman? ♡</h2>
+
+    <div class="reason-container">
+
+        <div class="reason-card">
+            <span>💖</span>
+            <h3>Tabassuming</h3>
+            <p>Tabassuming kunimni yorqin qiladi.</p>
+        </div>
+
+        <div class="reason-card">
+            <span>🌸</span>
+            <h3>Mehribonliging</h3>
+            <p>Mehribonliging juda qadrlidir.</p>
+        </div>
+
+        <div class="reason-card">
+            <span>✨</span>
+            <h3>O'zgachaliging</h3>
+            <p>Sen men uchun alohida insonsan.</p>
+        </div>
+
+        <div class="reason-card">
+            <span>❤️</span>
+            <h3>Sen borliging</h3>
+            <p>Hayotimda borligingning o'zi katta baxt.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="letter" id="letter">
+
+    <div class="letter-box">
+
+        <span class="big-heart">💌</span>
+
+        <h2>Azizim Dilnoza!</h2>
+
+        <p>
+            Balki bu oddiy bir web-saytdir,
+            lekin uning ortida senga atalgan
+            samimiy hislar bor.
+
+            Har doim yuzingdan tabassum arimasin.
+            Orzularing amalga oshsin.
+            Sen baxtli bo'lishga loyiqsan!
+
+            <br><br>
+
+            <strong>Doimo baxtli bo'l! ❤️</strong>
+        </p>
+
+        <h3>Mehr bilan... ♡</h3>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>Made with ❤️ for Dilnoza</p>
+    <p>© 2026 | Forever Special ♡</p>
+</footer>
+
+</body>
+</html>
